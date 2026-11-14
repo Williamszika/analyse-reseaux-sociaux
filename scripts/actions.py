@@ -24,7 +24,7 @@ from common import DONNEES, comptes, load, maintenant, profil, save
 
 DOSSIER = os.path.join(DONNEES, "actions")
 TYPES = {"publication": False, "commentaire": False, "reponse": False, "message": False, "profil": False,
-         "programmation": False, "boost": True, "campagne": True}
+         "programmation": False, "groupe": False, "partage": False, "boost": True, "campagne": True}
 
 
 def chemin(i):
